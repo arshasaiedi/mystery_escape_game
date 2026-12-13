@@ -11,6 +11,7 @@ A simple game built using Python where you must find out how to escape.
 - Use the key to open the door and escape
 - Ask for a hint that changes depending on whether you have the key
 - Choose different actions and see different results
+- **NEW FEATURE** You now get 3 limited hints
 
 ## How to Run
 
