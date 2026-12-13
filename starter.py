@@ -11,6 +11,8 @@ def show_intro():
 def play_room():
     has_key = False
 
+    hints_left = 3
+
     while True:
         print()
         print("What do you want to do?")
@@ -49,10 +51,15 @@ def play_room():
 
         elif choice == "4":
             print()
-            if has_key:
-                print("Hint: Try going for the door")
+            if hints_left == 0:
+                print("No hints remaining")
             else:
-                print("Hint: Check under the table")
+                hints_left -= 1
+                if has_key:
+                    print("Try the door")
+                else:
+                    print("Go look under the table")
+                print(f"Hints left: {hints_left}")
 
         else:
             print()
